@@ -1,0 +1,1 @@
+"""Rapports sur les ventes de la semaine, à partir d'un fichier CSV."""
