@@ -10,7 +10,7 @@ requires-python = ">=3.14"
 dependencies = []
 
 [project.scripts]
-tp09-ventes = "tp09_ventes.main:main"
+ventes = "tp09_ventes.main:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]

@@ -3,7 +3,11 @@
 import sys
 from pathlib import Path
 
-from tp09_ventes.calculs import chiffre_par_article, chiffre_par_client, chiffre_par_jour
+from tp09_ventes.calculs import (
+    chiffre_par_article,
+    chiffre_par_client,
+    chiffre_par_jour,
+)
 from tp09_ventes.ecriture import ecrire_chiffre_par_jour, ecrire_rapport, ecrire_resume
 from tp09_ventes.lecture import lire_ventes
 
