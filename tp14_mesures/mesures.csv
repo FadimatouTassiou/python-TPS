@@ -1,0 +1,603 @@
+instant;quartier;operateur;debit;latence
+2026-11-02 19:00:00;Plateau;Kaoura Mobile;1.72;99
+2026-11-06 10:00:00;Harobanda;Kaoura Mobile;2.91;47
+2026-11-08 14:00:00;Lazaret;NigerNet;5.22;38
+2026-11-05 17:00:00;Lazaret;NigerNet;9.17;
+2026-11-07 11:00:00;Lazaret;SahelTel;8.36;42
+2026-11-06 17:00:00;Yantala;SahelTel;7.84;145
+2026-11-07 23:00:00;Yantala;Kaoura Mobile;2.78;69
+2026-11-04 14:00:00;Plateau;SahelTel;7.03;126
+2026-11-06 13:00:00;Talladjé;NigerNet;5.2;149
+2026-11-07 14:00:00;Yantala;SahelTel;7.07;76
+2026-11-04 16:00:00;Lazaret;Kaoura Mobile;4.9;28
+2026-11-05 23:00:00;Talladjé;SahelTel;3.66;58
+2026-11-08 23:00:00;Harobanda;SahelTel;6.44;84
+2026-11-08 17:00:00;Talladjé;SahelTel;8.22;53
+2026-11-02 13:00:00;Yantala;NigerNet;3.85;170
+2026-11-06 22:00:00;Plateau;Kaoura Mobile;3.72;51
+2026-11-03 22:00:00;Lazaret;SahelTel;2.4;58
+2026-11-03 17:00:00;Plateau;NigerNet;8.3;99
+2026-11-08 18:00:00;Yantala;SahelTel;5.47;31
+2026-11-06 14:00:00;Talladjé;Kaoura Mobile;3.36;127
+2026-11-06 21:00:00;Harobanda;NigerNet;2.14;114
+2026-11-08 09:00:00;Plateau;SahelTel;13.32;39
+2026-11-02 14:00:00;Lazaret;Kaoura Mobile;5.26;54
+2026-11-03 11:00:00;Harobanda;NigerNet;2.02;52
+2026-11-03 08:00:00;Lazaret;SahelTel;7.42;28
+2026-11-03 12:00:00;Lazaret;SahelTel;9.45;75
+2026-11-02 14:00:00;Talladjé;Kaoura Mobile;2.8;140
+2026-11-04 18:00:00;Harobanda;NigerNet;3.26;39
+2026-11-07 12:00:00;Harobanda;SahelTel;9.01;137
+2026-11-06 08:00:00;Plateau;NigerNet;4.03;45
+2026-11-05 13:00:00;Lazaret;SahelTel;5.42;76
+2026-11-06 19:00:00;Talladjé;SahelTel;3.6;141
+2026-11-06 08:00:00;Plateau;NigerNet;4.46;128
+2026-11-08 22:00:00;Plateau;SahelTel;7.27;58
+2026-11-03 07:00:00;Harobanda;NigerNet;5.06;65
+2026-11-04 18:00:00;Yantala;NigerNet;10.61;91
+2026-11-02 13:00:00;Talladjé;Kaoura Mobile;4.51;46
+2026-11-07 15:00:00;Harobanda;Kaoura Mobile;1.8;114
+2026-11-06 19:00:00;Yantala;SahelTel;5.81;144
+2026-11-06 09:00:00;Harobanda;SahelTel;9.22;
+2026-11-08 08:00:00;Lazaret;Kaoura Mobile;3.06;67
+2026-11-06 13:00:00;Lazaret;Kaoura Mobile;2.84;136
+2026-11-05 07:00:00;Yantala;SahelTel;8.19;93
+2026-11-08 06:00:00;Harobanda;NigerNet;3.58;124
+2026-11-04 20:00:00;Lazaret;NigerNet;3.59;96
+2026-11-06 08:00:00;Plateau;Kaoura Mobile;2.1;72
+2026-11-08 22:00:00;Harobanda;SahelTel;3.8;63
+2026-11-02 06:00:00;Yantala;Kaoura Mobile;5.84;45
+2026-11-04 23:00:00;Talladjé;SahelTel;5.98;54
+2026-11-03 14:00:00;Yantala;SahelTel;13.18;65
+2026-11-03 13:00:00;Talladjé;SahelTel;4.82;47
+2026-11-06 11:00:00;Plateau;SahelTel;9.39;63
+2026-11-03 12:00:00;Plateau;NigerNet;2.76;89
+2026-11-02 19:00:00;Talladjé;NigerNet;2.4;44
+2026-11-04 13:00:00;Yantala;SahelTel;6.77;114
+2026-11-08 07:00:00;Lazaret;SahelTel;6.27;36
+2026-11-02 11:00:00;Lazaret;NigerNet;6.71;77
+2026-11-02 21:00:00;Harobanda;NigerNet;2.15;138
+2026-11-02 17:00:00;Talladjé;Kaoura Mobile;6.01;100
+2026-11-03 23:00:00;Harobanda;Kaoura Mobile;3.26;104
+2026-11-05 14:00:00;Harobanda;Kaoura Mobile;3.64;111
+2026-11-05 23:00:00;Harobanda;NigerNet;5.56;40
+2026-11-04 13:00:00;Talladjé;SahelTel;9.39;128
+2026-11-05 15:00:00;Yantala;Kaoura Mobile;4.11;94
+2026-11-04 10:00:00;Harobanda;SahelTel;3.82;83
+2026-11-08 18:00:00;Yantala;SahelTel;11.64;68
+2026-11-03 22:00:00;Lazaret;NigerNet;3.69;40
+2026-11-08 21:00:00;Plateau;NigerNet;6.22;109
+2026-11-05 06:00:00;Plateau;Kaoura Mobile;;72
+2026-11-08 17:00:00;Yantala;NigerNet;9.42;35
+2026-11-05 20:00:00;Plateau;Kaoura Mobile;2.68;71
+2026-11-06 17:00:00;Lazaret;NigerNet;3.47;74
+2026-11-04 21:00:00;Talladjé;Kaoura Mobile;1.56;44
+2026-11-03 13:00:00;Harobanda;Kaoura Mobile;1.8;116
+2026-11-08 21:00:00;Harobanda;NigerNet;2.96;78
+2026-11-06 10:00:00;Plateau;Kaoura Mobile;7.6;119
+2026-11-06 08:00:00;Plateau;NigerNet;12.75;90
+2026-11-04 18:00:00;Lazaret;NigerNet;6.6;35
+2026-11-05 22:00:00;Harobanda;Kaoura Mobile;1.48;97
+2026-11-08 16:00:00;Harobanda;Kaoura Mobile;3.1;
+2026-11-05 12:00:00;Yantala;Kaoura Mobile;5.89;102
+2026-11-04 20:00:00;Yantala;NigerNet;3.39;141
+2026-11-06 10:00:00;Plateau;SahelTel;8.16;42
+2026-11-02 10:00:00;Harobanda;Kaoura Mobile;4.33;41
+2026-11-06 22:00:00;Harobanda;SahelTel;5.43;50
+2026-11-02 17:00:00;Talladjé;NigerNet;6.67;49
+2026-11-03 11:00:00;Talladjé;NigerNet;5.54;79
+2026-11-04 23:00:00;Harobanda;NigerNet;5.91;51
+2026-11-07 08:00:00;Harobanda;Kaoura Mobile;4.35;
+2026-11-03 14:00:00;Harobanda;SahelTel;3.83;153
+2026-11-06 23:00:00;Harobanda;SahelTel;6.18;101
+2026-11-04 18:00:00;Plateau;SahelTel;7.51;33
+2026-11-07 08:00:00;Lazaret;Kaoura Mobile;4.38;126
+2026-11-02 06:00:00;Yantala;NigerNet;9.95;75
+2026-11-07 08:00:00;Lazaret;Kaoura Mobile;3.66;75
+2026-11-07 07:00:00;Talladjé;Kaoura Mobile;1.41;100
+2026-11-08 17:00:00;Yantala;Kaoura Mobile;3.87;69
+2026-11-02 07:00:00;Lazaret;SahelTel;6.66;32
+2026-11-07 14:00:00;Lazaret;SahelTel;7.44;63
+2026-11-04 21:00:00;Talladjé;NigerNet;2.99;70
+2026-11-03 22:00:00;Talladjé;Kaoura Mobile;2.14;96
+2026-11-07 22:00:00;Plateau;NigerNet;4.18;58
+2026-11-02 18:00:00;Lazaret;Kaoura Mobile;3.04;67
+2026-11-08 16:00:00;Harobanda;Kaoura Mobile;2.52;
+2026-11-05 17:00:00;Yantala;NigerNet;4.0;104
+2026-11-06 07:00:00;Yantala;NigerNet;6.6;
+2026-11-04 07:00:00;Harobanda;Kaoura Mobile;4.28;87
+2026-11-05 12:00:00;Harobanda;NigerNet;2.67;80
+2026-11-07 18:00:00;Plateau;Kaoura Mobile;3.21;80
+2026-11-03 18:00:00;Talladjé;SahelTel;6.67;103
+2026-11-08 11:00:00;Yantala;Kaoura Mobile;5.66;73
+2026-11-06 06:00:00;Plateau;NigerNet;11.58;
+2026-11-06 10:00:00;Yantala;Kaoura Mobile;2.95;136
+2026-11-07 23:00:00;Harobanda;SahelTel;6.87;
+2026-11-04 16:00:00;Harobanda;Kaoura Mobile;4.44;95
+2026-11-07 11:00:00;Talladjé;SahelTel;7.61;31
+2026-11-03 17:00:00;Yantala;Kaoura Mobile;5.42;59
+2026-11-05 12:00:00;Harobanda;SahelTel;5.47;100
+2026-11-06 20:00:00;Harobanda;Kaoura Mobile;1.81;83
+2026-11-02 19:00:00;Talladjé;Kaoura Mobile;1.03;63
+2026-11-02 06:00:00;Lazaret;SahelTel;8.06;36
+2026-11-08 14:00:00;Plateau;Kaoura Mobile;5.14;105
+2026-11-07 20:00:00;Lazaret;SahelTel;4.93;53
+2026-11-03 23:00:00;Lazaret;SahelTel;5.09;73
+2026-11-08 12:00:00;Harobanda;Kaoura Mobile;1.64;123
+2026-11-06 09:00:00;Lazaret;SahelTel;4.06;82
+2026-11-04 22:00:00;Plateau;NigerNet;3.86;45
+2026-11-04 22:00:00;Lazaret;NigerNet;4.91;75
+2026-11-02 08:00:00;Plateau;Kaoura Mobile;4.72;27
+2026-11-06 06:00:00;Plateau;NigerNet;6.55;100
+2026-11-02 14:00:00;Lazaret;SahelTel;10.1;72
+2026-11-06 21:00:00;Harobanda;SahelTel;3.74;133
+2026-11-02 19:00:00;Yantala;Kaoura Mobile;2.99;77
+2026-11-06 13:00:00;Yantala;SahelTel;11.84;75
+2026-11-06 20:00:00;Talladjé;Kaoura Mobile;2.17;77
+2026-11-05 09:00:00;Harobanda;NigerNet;4.48;99
+2026-11-07 23:00:00;Lazaret;SahelTel;8.67;127
+2026-11-08 11:00:00;Lazaret;NigerNet;4.01;82
+2026-11-05 13:00:00;Plateau;Kaoura Mobile;6.57;40
+2026-11-06 23:00:00;Harobanda;NigerNet;6.09;
+2026-11-05 23:00:00;Lazaret;NigerNet;4.98;38
+2026-11-07 19:00:00;Plateau;SahelTel;7.21;79
+2026-11-08 19:00:00;Lazaret;Kaoura Mobile;2.64;53
+2026-11-02 07:00:00;Plateau;NigerNet;7.48;45
+2026-11-02 14:00:00;Harobanda;NigerNet;4.48;90
+2026-11-08 19:00:00;Talladjé;SahelTel;2.45;145
+2026-11-03 17:00:00;Lazaret;SahelTel;8.75;28
+2026-11-03 09:00:00;Plateau;Kaoura Mobile;3.86;82
+2026-11-06 06:00:00;Lazaret;SahelTel;9.73;150
+2026-11-03 23:00:00;Harobanda;Kaoura Mobile;4.79;
+2026-11-06 15:00:00;Yantala;NigerNet;8.25;64
+2026-11-02 22:00:00;Lazaret;Kaoura Mobile;2.53;80
+2026-11-06 06:00:00;Harobanda;SahelTel;;57
+2026-11-05 12:00:00;Lazaret;NigerNet;6.23;40
+2026-11-08 18:00:00;Lazaret;NigerNet;8.08;85
+2026-11-05 19:00:00;Yantala;NigerNet;4.72;132
+2026-11-05 21:00:00;Plateau;SahelTel;6.62;43
+2026-11-03 08:00:00;Lazaret;Kaoura Mobile;3.75;98
+2026-11-06 16:00:00;Harobanda;NigerNet;5.79;55
+2026-11-04 06:00:00;Talladjé;SahelTel;8.93;105
+2026-11-08 18:00:00;Lazaret;SahelTel;10.55;39
+2026-11-08 15:00:00;Plateau;SahelTel;17.62;136
+2026-11-08 11:00:00;Lazaret;Kaoura Mobile;4.69;97
+2026-11-08 06:00:00;Lazaret;NigerNet;6.81;37
+2026-11-02 22:00:00;Yantala;NigerNet;1.34;76
+2026-11-02 22:00:00;Plateau;SahelTel;7.54;35
+2026-11-03 19:00:00;Yantala;SahelTel;6.83;
+2026-11-05 18:00:00;Lazaret;Kaoura Mobile;;62
+2026-11-08 20:00:00;Harobanda;Kaoura Mobile;2.16;49
+2026-11-04 13:00:00;Talladjé;SahelTel;5.06;
+2026-11-04 06:00:00;Yantala;Kaoura Mobile;4.41;82
+2026-11-06 14:00:00;Plateau;NigerNet;12.56;48
+2026-11-06 22:00:00;Yantala;Kaoura Mobile;2.01;49
+2026-11-03 18:00:00;Plateau;Kaoura Mobile;5.27;54
+2026-11-05 20:00:00;Talladjé;Kaoura Mobile;1.45;
+2026-11-08 14:00:00;Harobanda;SahelTel;2.82;
+2026-11-08 19:00:00;Lazaret;SahelTel;3.53;125
+2026-11-03 09:00:00;Lazaret;NigerNet;6.1;75
+2026-11-04 21:00:00;Harobanda;SahelTel;2.16;111
+2026-11-05 14:00:00;Harobanda;SahelTel;7.11;50
+2026-11-04 10:00:00;Lazaret;Kaoura Mobile;2.45;78
+2026-11-02 21:00:00;Talladjé;NigerNet;3.41;149
+2026-11-08 15:00:00;Plateau;SahelTel;7.65;84
+2026-11-07 13:00:00;Harobanda;SahelTel;5.89;40
+2026-11-03 18:00:00;Yantala;SahelTel;12.89;34
+2026-11-07 14:00:00;Talladjé;NigerNet;5.48;76
+2026-11-05 20:00:00;Plateau;Kaoura Mobile;1.82;90
+2026-11-07 06:00:00;Talladjé;SahelTel;7.47;125
+2026-11-02 15:00:00;Talladjé;NigerNet;6.73;34
+2026-11-06 16:00:00;Yantala;NigerNet;5.97;40
+2026-11-03 09:00:00;Lazaret;NigerNet;8.72;100
+2026-11-06 16:00:00;Lazaret;Kaoura Mobile;2.25;79
+2026-11-05 07:00:00;Plateau;SahelTel;11.35;120
+2026-11-02 16:00:00;Talladjé;Kaoura Mobile;3.43;54
+2026-11-08 08:00:00;Lazaret;NigerNet;3.99;69
+2026-11-04 09:00:00;Talladjé;SahelTel;5.01;81
+2026-11-04 09:00:00;Yantala;SahelTel;11.26;125
+2026-11-08 12:00:00;Lazaret;NigerNet;6.12;58
+2026-11-04 16:00:00;Plateau;Kaoura Mobile;5.43;64
+2026-11-05 09:00:00;Harobanda;Kaoura Mobile;3.66;96
+2026-11-07 16:00:00;Talladjé;Kaoura Mobile;5.5;55
+2026-11-08 18:00:00;Plateau;NigerNet;9.05;95
+2026-11-02 14:00:00;Plateau;Kaoura Mobile;6.55;46
+2026-11-06 17:00:00;Lazaret;NigerNet;;109
+2026-11-07 14:00:00;Talladjé;Kaoura Mobile;4.43;45
+2026-11-05 20:00:00;Yantala;Kaoura Mobile;2.37;141
+2026-11-06 06:00:00;Plateau;Kaoura Mobile;6.98;135
+2026-11-06 22:00:00;Harobanda;Kaoura Mobile;2.15;135
+2026-11-06 08:00:00;Yantala;Kaoura Mobile;6.91;106
+2026-11-08 14:00:00;Talladjé;Kaoura Mobile;2.97;161
+2026-11-08 13:00:00;Harobanda;NigerNet;6.35;42
+2026-11-08 06:00:00;Lazaret;NigerNet;4.63;83
+2026-11-07 17:00:00;Talladjé;Kaoura Mobile;4.65;66
+2026-11-07 18:00:00;Harobanda;SahelTel;3.85;95
+2026-11-06 07:00:00;Talladjé;SahelTel;5.24;
+2026-11-02 15:00:00;Yantala;Kaoura Mobile;3.81;61
+2026-11-02 22:00:00;Yantala;Kaoura Mobile;3.08;109
+2026-11-03 18:00:00;Plateau;SahelTel;9.74;52
+2026-11-03 21:00:00;Yantala;Kaoura Mobile;2.03;59
+2026-11-05 22:00:00;Yantala;Kaoura Mobile;1.8;100
+2026-11-07 23:00:00;Plateau;NigerNet;10.9;86
+2026-11-08 09:00:00;Lazaret;NigerNet;6.61;117
+2026-11-07 09:00:00;Yantala;Kaoura Mobile;4.75;140
+2026-11-03 19:00:00;Yantala;SahelTel;3.67;85
+2026-11-05 21:00:00;Plateau;SahelTel;3.99;129
+2026-11-07 20:00:00;Plateau;NigerNet;5.98;51
+2026-11-04 18:00:00;Plateau;Kaoura Mobile;6.07;57
+2026-11-02 17:00:00;Lazaret;NigerNet;5.05;165
+2026-11-04 06:00:00;Harobanda;SahelTel;3.06;57
+2026-11-07 17:00:00;Talladjé;Kaoura Mobile;4.8;67
+2026-11-05 14:00:00;Harobanda;Kaoura Mobile;1.76;143
+2026-11-07 13:00:00;Harobanda;SahelTel;7.11;131
+2026-11-03 10:00:00;Lazaret;SahelTel;5.77;50
+2026-11-02 17:00:00;Yantala;NigerNet;2.8;54
+2026-11-08 06:00:00;Yantala;SahelTel;10.31;48
+2026-11-07 18:00:00;Harobanda;SahelTel;6.0;
+2026-11-05 11:00:00;Lazaret;NigerNet;7.22;55
+2026-11-07 06:00:00;Lazaret;SahelTel;4.13;63
+2026-11-08 23:00:00;Plateau;Kaoura Mobile;6.19;100
+2026-11-02 06:00:00;Lazaret;NigerNet;4.7;72
+2026-11-02 15:00:00;Plateau;Kaoura Mobile;6.83;37
+2026-11-08 13:00:00;Plateau;SahelTel;14.11;30
+2026-11-06 16:00:00;Harobanda;SahelTel;4.81;122
+2026-11-03 21:00:00;Plateau;Kaoura Mobile;2.5;161
+2026-11-05 17:00:00;Plateau;NigerNet;8.74;55
+2026-11-07 15:00:00;Lazaret;NigerNet;6.31;132
+2026-11-08 09:00:00;Harobanda;NigerNet;2.51;148
+2026-11-06 19:00:00;Harobanda;NigerNet;2.24;51
+2026-11-08 11:00:00;Yantala;Kaoura Mobile;4.59;91
+2026-11-08 21:00:00;Harobanda;SahelTel;4.2;90
+2026-11-08 09:00:00;Harobanda;NigerNet;3.89;40
+2026-11-08 21:00:00;Lazaret;Kaoura Mobile;1.52;76
+2026-11-06 12:00:00;Yantala;Kaoura Mobile;3.31;100
+2026-11-05 23:00:00;Talladjé;NigerNet;7.53;38
+2026-11-02 21:00:00;Talladjé;Kaoura Mobile;2.02;103
+2026-11-08 12:00:00;Talladjé;Kaoura Mobile;2.18;80
+2026-11-05 21:00:00;Harobanda;SahelTel;2.36;60
+2026-11-02 13:00:00;Lazaret;SahelTel;10.35;109
+2026-11-03 19:00:00;Yantala;SahelTel;5.81;91
+2026-11-05 10:00:00;Harobanda;Kaoura Mobile;2.78;73
+2026-11-04 15:00:00;Lazaret;Kaoura Mobile;4.76;156
+2026-11-05 11:00:00;Yantala;Kaoura Mobile;2.78;57
+2026-11-03 09:00:00;Yantala;Kaoura Mobile;3.86;40
+2026-11-07 15:00:00;Harobanda;Kaoura Mobile;3.33;65
+2026-11-03 11:00:00;Talladjé;Kaoura Mobile;5.11;105
+2026-11-03 13:00:00;Harobanda;NigerNet;5.48;41
+2026-11-08 10:00:00;Lazaret;NigerNet;8.46;138
+2026-11-05 16:00:00;Yantala;NigerNet;7.11;94
+2026-11-08 12:00:00;Yantala;Kaoura Mobile;2.16;35
+2026-11-06 08:00:00;Harobanda;Kaoura Mobile;;61
+2026-11-04 20:00:00;Lazaret;Kaoura Mobile;;80
+2026-11-08 10:00:00;Yantala;Kaoura Mobile;3.17;82
+2026-11-04 22:00:00;Talladjé;Kaoura Mobile;2.27;117
+2026-11-02 17:00:00;Talladjé;SahelTel;5.5;140
+2026-11-07 18:00:00;Harobanda;NigerNet;6.91;70
+2026-11-07 22:00:00;Harobanda;SahelTel;4.65;65
+2026-11-06 08:00:00;Lazaret;Kaoura Mobile;1.87;132
+2026-11-06 17:00:00;Harobanda;SahelTel;7.35;68
+2026-11-07 06:00:00;Harobanda;SahelTel;5.39;62
+2026-11-06 15:00:00;Yantala;Kaoura Mobile;3.44;58
+2026-11-07 15:00:00;Yantala;SahelTel;10.32;111
+2026-11-08 09:00:00;Lazaret;NigerNet;4.67;81
+2026-11-04 21:00:00;Harobanda;SahelTel;3.09;39
+2026-11-05 06:00:00;Plateau;Kaoura Mobile;8.24;128
+2026-11-06 19:00:00;Harobanda;SahelTel;4.15;50
+2026-11-02 09:00:00;Plateau;NigerNet;8.83;74
+2026-11-06 22:00:00;Lazaret;SahelTel;5.01;130
+2026-11-07 10:00:00;Plateau;NigerNet;6.14;31
+2026-11-08 08:00:00;Harobanda;NigerNet;3.03;
+2026-11-02 18:00:00;Harobanda;NigerNet;5.86;54
+2026-11-02 06:00:00;Harobanda;SahelTel;6.86;83
+2026-11-08 07:00:00;Talladjé;SahelTel;2.68;97
+2026-11-02 09:00:00;Yantala;NigerNet;3.79;98
+2026-11-02 22:00:00;Lazaret;NigerNet;1.85;78
+2026-11-03 22:00:00;Talladjé;SahelTel;3.08;64
+2026-11-02 14:00:00;Yantala;NigerNet;7.85;68
+2026-11-06 06:00:00;Lazaret;Kaoura Mobile;4.21;33
+2026-11-03 17:00:00;Lazaret;SahelTel;9.43;121
+2026-11-06 08:00:00;Harobanda;NigerNet;4.13;117
+2026-11-04 12:00:00;Plateau;Kaoura Mobile;5.15;41
+2026-11-06 06:00:00;Yantala;NigerNet;10.04;72
+2026-11-03 12:00:00;Plateau;Kaoura Mobile;6.07;45
+2026-11-02 14:00:00;Lazaret;Kaoura Mobile;4.89;67
+2026-11-05 19:00:00;Yantala;NigerNet;3.18;125
+2026-11-07 12:00:00;Harobanda;Kaoura Mobile;2.55;87
+2026-11-07 15:00:00;Yantala;SahelTel;7.44;41
+2026-11-02 15:00:00;Lazaret;Kaoura Mobile;5.2;45
+2026-11-04 12:00:00;Lazaret;Kaoura Mobile;2.89;72
+2026-11-06 11:00:00;Plateau;NigerNet;6.5;109
+2026-11-05 22:00:00;Lazaret;Kaoura Mobile;2.06;116
+2026-11-08 06:00:00;Plateau;SahelTel;8.51;79
+2026-11-02 22:00:00;Harobanda;SahelTel;3.88;57
+2026-11-02 13:00:00;Yantala;Kaoura Mobile;3.55;83
+2026-11-05 20:00:00;Yantala;SahelTel;5.25;65
+2026-11-03 19:00:00;Talladjé;SahelTel;2.37;92
+2026-11-06 08:00:00;Talladjé;SahelTel;9.41;119
+2026-11-08 13:00:00;Yantala;Kaoura Mobile;4.81;50
+2026-11-04 06:00:00;Yantala;Kaoura Mobile;4.15;90
+2026-11-04 08:00:00;Lazaret;Kaoura Mobile;3.25;130
+2026-11-04 20:00:00;Plateau;Kaoura Mobile;1.85;97
+2026-11-04 20:00:00;Harobanda;NigerNet;2.11;50
+2026-11-04 08:00:00;Harobanda;NigerNet;4.67;50
+2026-11-07 16:00:00;Talladjé;NigerNet;8.32;162
+2026-11-04 09:00:00;Talladjé;Kaoura Mobile;4.46;51
+2026-11-04 17:00:00;Talladjé;SahelTel;4.71;106
+2026-11-04 14:00:00;Talladjé;NigerNet;2.62;62
+2026-11-08 20:00:00;Harobanda;Kaoura Mobile;1.12;88
+2026-11-08 10:00:00;Lazaret;SahelTel;9.66;79
+2026-11-05 11:00:00;Harobanda;SahelTel;8.94;85
+2026-11-05 16:00:00;Yantala;SahelTel;9.94;76
+2026-11-06 16:00:00;Harobanda;SahelTel;4.22;54
+2026-11-04 07:00:00;Plateau;Kaoura Mobile;7.05;100
+2026-11-07 20:00:00;Talladjé;SahelTel;4.38;66
+2026-11-05 16:00:00;Lazaret;Kaoura Mobile;3.84;64
+2026-11-07 14:00:00;Yantala;Kaoura Mobile;4.75;47
+2026-11-05 10:00:00;Yantala;SahelTel;11.0;81
+2026-11-08 09:00:00;Harobanda;SahelTel;3.33;70
+2026-11-05 16:00:00;Yantala;Kaoura Mobile;4.01;97
+2026-11-07 20:00:00;Talladjé;NigerNet;2.16;88
+2026-11-02 18:00:00;Talladjé;SahelTel;9.44;27
+2026-11-06 19:00:00;Yantala;NigerNet;5.27;69
+2026-11-06 12:00:00;Plateau;Kaoura Mobile;6.33;27
+2026-11-08 14:00:00;Plateau;NigerNet;11.18;39
+2026-11-06 14:00:00;Yantala;NigerNet;3.73;98
+2026-11-03 07:00:00;Plateau;NigerNet;4.57;39
+2026-11-03 09:00:00;Lazaret;Kaoura Mobile;2.5;136
+2026-11-04 21:00:00;Talladjé;NigerNet;2.4;42
+2026-11-04 14:00:00;Yantala;SahelTel;8.68;78
+2026-11-04 20:00:00;Lazaret;Kaoura Mobile;2.29;74
+2026-11-02 11:00:00;Yantala;SahelTel;9.1;126
+2026-11-07 21:00:00;Plateau;Kaoura Mobile;3.82;62
+2026-11-06 14:00:00;Lazaret;Kaoura Mobile;3.98;37
+2026-11-06 09:00:00;Yantala;Kaoura Mobile;4.82;91
+2026-11-05 14:00:00;Harobanda;Kaoura Mobile;2.51;73
+2026-11-07 12:00:00;Talladjé;Kaoura Mobile;3.12;75
+2026-11-07 23:00:00;Harobanda;SahelTel;7.4;40
+2026-11-08 14:00:00;Yantala;NigerNet;7.41;60
+2026-11-02 11:00:00;Lazaret;NigerNet;4.2;69
+2026-11-02 21:00:00;Plateau;Kaoura Mobile;3.98;61
+2026-11-07 09:00:00;Yantala;SahelTel;10.7;26
+2026-11-02 12:00:00;Talladjé;Kaoura Mobile;3.86;58
+2026-11-07 23:00:00;Lazaret;Kaoura Mobile;3.26;124
+2026-11-05 08:00:00;Talladjé;SahelTel;8.11;
+2026-11-06 16:00:00;Plateau;Kaoura Mobile;6.34;39
+2026-11-02 20:00:00;Plateau;SahelTel;3.6;142
+2026-11-07 13:00:00;Yantala;Kaoura Mobile;5.77;54
+2026-11-08 17:00:00;Plateau;Kaoura Mobile;5.26;65
+2026-11-04 12:00:00;Talladjé;Kaoura Mobile;2.34;141
+2026-11-06 16:00:00;Harobanda;Kaoura Mobile;2.4;64
+2026-11-06 22:00:00;Talladjé;SahelTel;4.82;80
+2026-11-05 09:00:00;Plateau;SahelTel;10.1;46
+2026-11-03 13:00:00;Harobanda;NigerNet;3.86;76
+2026-11-04 17:00:00;Plateau;NigerNet;7.33;41
+2026-11-03 23:00:00;Harobanda;Kaoura Mobile;4.38;139
+2026-11-08 17:00:00;Harobanda;Kaoura Mobile;1.59;
+2026-11-07 20:00:00;Talladjé;SahelTel;4.46;66
+2026-11-05 09:00:00;Lazaret;NigerNet;4.29;81
+2026-11-05 21:00:00;Talladjé;SahelTel;3.97;73
+2026-11-02 22:00:00;Yantala;NigerNet;3.83;42
+2026-11-04 21:00:00;Yantala;SahelTel;3.18;117
+2026-11-04 14:00:00;Yantala;NigerNet;3.47;109
+2026-11-07 21:00:00;Plateau;NigerNet;4.66;145
+2026-11-03 18:00:00;Plateau;Kaoura Mobile;7.22;126
+2026-11-02 09:00:00;Talladjé;NigerNet;6.78;51
+2026-11-02 17:00:00;Talladjé;Kaoura Mobile;3.61;102
+2026-11-03 06:00:00;Harobanda;Kaoura Mobile;2.57;
+2026-11-08 21:00:00;Lazaret;Kaoura Mobile;1.12;96
+2026-11-07 12:00:00;Talladjé;NigerNet;7.52;160
+2026-11-08 20:00:00;Lazaret;NigerNet;3.58;122
+2026-11-08 10:00:00;Talladjé;Kaoura Mobile;3.43;74
+2026-11-06 15:00:00;Harobanda;NigerNet;2.78;
+2026-11-07 17:00:00;Yantala;NigerNet;4.15;70
+2026-11-05 10:00:00;Harobanda;NigerNet;4.04;43
+2026-11-05 06:00:00;Harobanda;Kaoura Mobile;2.42;57
+2026-11-05 19:00:00;Lazaret;NigerNet;5.0;40
+2026-11-05 23:00:00;Plateau;Kaoura Mobile;5.94;
+2026-11-04 11:00:00;Plateau;Kaoura Mobile;4.04;121
+2026-11-07 12:00:00;Lazaret;SahelTel;8.41;37
+2026-11-02 09:00:00;Lazaret;SahelTel;6.13;64
+2026-11-07 22:00:00;Yantala;SahelTel;2.5;114
+2026-11-02 14:00:00;Harobanda;Kaoura Mobile;3.89;47
+2026-11-03 15:00:00;Talladjé;SahelTel;3.7;76
+2026-11-03 11:00:00;Plateau;Kaoura Mobile;7.51;39
+2026-11-05 15:00:00;Lazaret;SahelTel;8.81;100
+2026-11-08 08:00:00;Lazaret;NigerNet;7.44;66
+2026-11-03 19:00:00;Yantala;Kaoura Mobile;2.62;45
+2026-11-02 23:00:00;Yantala;Kaoura Mobile;4.97;62
+2026-11-06 16:00:00;Plateau;SahelTel;11.05;123
+2026-11-02 17:00:00;Talladjé;Kaoura Mobile;2.59;84
+2026-11-08 21:00:00;Yantala;SahelTel;3.52;113
+2026-11-07 22:00:00;Yantala;NigerNet;2.95;42
+2026-11-06 09:00:00;Harobanda;NigerNet;3.43;137
+2026-11-03 21:00:00;Yantala;Kaoura Mobile;;78
+2026-11-07 15:00:00;Lazaret;Kaoura Mobile;5.93;84
+2026-11-02 09:00:00;Harobanda;NigerNet;4.58;67
+2026-11-08 12:00:00;Harobanda;Kaoura Mobile;1.18;60
+2026-11-02 10:00:00;Talladjé;SahelTel;7.61;139
+2026-11-02 23:00:00;Talladjé;SahelTel;5.58;120
+2026-11-02 21:00:00;Plateau;SahelTel;9.1;57
+2026-11-03 07:00:00;Yantala;NigerNet;4.6;160
+2026-11-06 17:00:00;Talladjé;NigerNet;4.88;73
+2026-11-05 13:00:00;Yantala;NigerNet;7.89;108
+2026-11-04 12:00:00;Plateau;NigerNet;5.33;44
+2026-11-08 19:00:00;Plateau;Kaoura Mobile;2.2;60
+2026-11-03 19:00:00;Yantala;SahelTel;7.05;30
+2026-11-07 08:00:00;Harobanda;SahelTel;6.51;136
+2026-11-03 08:00:00;Lazaret;NigerNet;6.98;61
+2026-11-08 13:00:00;Harobanda;SahelTel;9.45;150
+2026-11-03 21:00:00;Harobanda;NigerNet;3.09;66
+2026-11-02 15:00:00;Plateau;SahelTel;15.11;41
+2026-11-02 10:00:00;Lazaret;NigerNet;6.09;92
+2026-11-06 07:00:00;Harobanda;SahelTel;6.37;74
+2026-11-03 13:00:00;Lazaret;Kaoura Mobile;2.98;57
+2026-11-06 17:00:00;Yantala;Kaoura Mobile;3.27;95
+2026-11-08 21:00:00;Lazaret;SahelTel;3.14;67
+2026-11-07 22:00:00;Yantala;SahelTel;3.89;69
+2026-11-04 18:00:00;Yantala;Kaoura Mobile;5.18;167
+2026-11-02 14:00:00;Talladjé;Kaoura Mobile;3.9;50
+2026-11-02 08:00:00;Lazaret;NigerNet;6.83;55
+2026-11-04 08:00:00;Plateau;Kaoura Mobile;5.06;106
+2026-11-06 23:00:00;Talladjé;NigerNet;6.2;66
+2026-11-02 06:00:00;Plateau;NigerNet;4.81;39
+2026-11-07 15:00:00;Yantala;SahelTel;12.4;64
+2026-11-07 17:00:00;Talladjé;NigerNet;3.33;55
+2026-11-07 11:00:00;Lazaret;NigerNet;4.2;117
+2026-11-05 17:00:00;Harobanda;SahelTel;4.23;127
+2026-11-07 15:00:00;Plateau;Kaoura Mobile;2.46;77
+2026-11-08 15:00:00;Yantala;Kaoura Mobile;3.23;152
+2026-11-05 17:00:00;Plateau;NigerNet;8.87;144
+2026-11-04 10:00:00;Talladjé;Kaoura Mobile;4.32;
+2026-11-02 14:00:00;Lazaret;SahelTel;7.57;116
+2026-11-02 20:00:00;Talladjé;Kaoura Mobile;2.46;135
+2026-11-04 12:00:00;Plateau;Kaoura Mobile;4.35;108
+2026-11-06 10:00:00;Yantala;NigerNet;7.43;39
+2026-11-03 18:00:00;Talladjé;SahelTel;7.86;123
+2026-11-05 17:00:00;Talladjé;Kaoura Mobile;4.8;147
+2026-11-06 06:00:00;Talladjé;SahelTel;9.17;35
+2026-11-06 07:00:00;Plateau;Kaoura Mobile;3.79;48
+2026-11-03 13:00:00;Talladjé;SahelTel;8.41;162
+2026-11-05 11:00:00;Plateau;Kaoura Mobile;5.01;145
+2026-11-03 22:00:00;Plateau;Kaoura Mobile;3.55;61
+2026-11-06 15:00:00;Yantala;NigerNet;4.24;34
+2026-11-02 07:00:00;Lazaret;SahelTel;8.33;90
+2026-11-04 10:00:00;Harobanda;SahelTel;8.7;77
+2026-11-02 07:00:00;Lazaret;SahelTel;12.85;33
+2026-11-03 09:00:00;Talladjé;SahelTel;6.05;36
+2026-11-07 22:00:00;Lazaret;NigerNet;2.03;61
+2026-11-07 16:00:00;Harobanda;NigerNet;5.56;100
+2026-11-02 18:00:00;Plateau;NigerNet;8.03;36
+2026-11-03 08:00:00;Yantala;SahelTel;3.7;116
+2026-11-03 07:00:00;Harobanda;Kaoura Mobile;2.82;104
+2026-11-06 23:00:00;Plateau;Kaoura Mobile;8.79;52
+2026-11-07 12:00:00;Lazaret;Kaoura Mobile;5.43;63
+2026-11-04 21:00:00;Lazaret;SahelTel;6.2;52
+2026-11-03 08:00:00;Talladjé;NigerNet;3.94;75
+2026-11-02 11:00:00;Lazaret;SahelTel;8.31;65
+2026-11-04 18:00:00;Plateau;SahelTel;13.42;61
+2026-11-02 21:00:00;Plateau;NigerNet;4.19;137
+2026-11-04 19:00:00;Lazaret;SahelTel;4.22;133
+2026-11-07 10:00:00;Harobanda;NigerNet;2.91;132
+2026-11-04 07:00:00;Yantala;SahelTel;13.63;79
+2026-11-06 12:00:00;Talladjé;SahelTel;7.43;42
+2026-11-04 12:00:00;Plateau;SahelTel;17.38;93
+2026-11-04 11:00:00;Yantala;NigerNet;6.69;106
+2026-11-08 14:00:00;Talladjé;NigerNet;7.32;100
+2026-11-06 22:00:00;Talladjé;SahelTel;5.43;100
+2026-11-07 13:00:00;Lazaret;Kaoura Mobile;;109
+2026-11-02 17:00:00;Harobanda;Kaoura Mobile;2.44;92
+2026-11-05 20:00:00;Yantala;SahelTel;6.09;56
+2026-11-03 17:00:00;Lazaret;NigerNet;3.29;124
+2026-11-06 22:00:00;Talladjé;SahelTel;1.42;55
+2026-11-02 20:00:00;Yantala;SahelTel;4.18;61
+2026-11-03 09:00:00;Yantala;SahelTel;8.19;108
+2026-11-03 11:00:00;Harobanda;NigerNet;3.05;54
+2026-11-08 16:00:00;Plateau;NigerNet;10.44;39
+2026-11-04 16:00:00;Lazaret;SahelTel;7.19;98
+2026-11-02 11:00:00;Talladjé;Kaoura Mobile;3.46;72
+2026-11-02 13:00:00;Plateau;SahelTel;11.96;37
+2026-11-03 06:00:00;Plateau;SahelTel;6.13;100
+2026-11-03 15:00:00;Lazaret;Kaoura Mobile;3.1;55
+2026-11-04 15:00:00;Plateau;SahelTel;5.38;62
+2026-11-05 18:00:00;Plateau;Kaoura Mobile;2.7;91
+2026-11-07 17:00:00;Lazaret;Kaoura Mobile;3.7;76
+2026-11-07 19:00:00;Talladjé;Kaoura Mobile;2.46;124
+2026-11-02 09:00:00;Harobanda;NigerNet;3.21;
+2026-11-02 18:00:00;Lazaret;Kaoura Mobile;4.65;70
+2026-11-03 15:00:00;Talladjé;SahelTel;10.65;36
+2026-11-07 20:00:00;Plateau;SahelTel;7.13;53
+2026-11-06 16:00:00;Lazaret;NigerNet;7.09;109
+2026-11-05 17:00:00;Yantala;Kaoura Mobile;4.43;57
+2026-11-02 07:00:00;Talladjé;Kaoura Mobile;2.5;126
+2026-11-02 11:00:00;Plateau;Kaoura Mobile;4.42;99
+2026-11-03 17:00:00;Talladjé;SahelTel;5.66;139
+2026-11-04 15:00:00;Lazaret;SahelTel;5.05;119
+2026-11-03 17:00:00;Harobanda;NigerNet;7.5;
+2026-11-08 18:00:00;Talladjé;Kaoura Mobile;4.8;138
+2026-11-06 12:00:00;Plateau;NigerNet;8.9;130
+2026-11-02 19:00:00;Talladjé;Kaoura Mobile;1.66;155
+2026-11-04 18:00:00;Harobanda;NigerNet;4.86;52
+2026-11-04 19:00:00;Talladjé;Kaoura Mobile;2.77;47
+2026-11-08 06:00:00;Harobanda;Kaoura Mobile;3.36;113
+2026-11-07 13:00:00;Lazaret;NigerNet;6.12;153
+2026-11-04 15:00:00;Lazaret;NigerNet;3.92;28
+2026-11-03 20:00:00;Talladjé;Kaoura Mobile;2.43;64
+2026-11-02 19:00:00;Harobanda;SahelTel;2.76;57
+2026-11-06 14:00:00;Harobanda;Kaoura Mobile;3.78;65
+2026-11-05 21:00:00;Lazaret;Kaoura Mobile;1.46;49
+2026-11-04 17:00:00;Talladjé;Kaoura Mobile;4.23;89
+2026-11-06 11:00:00;Lazaret;SahelTel;6.98;78
+2026-11-06 22:00:00;Talladjé;SahelTel;4.75;107
+2026-11-07 22:00:00;Harobanda;Kaoura Mobile;2.67;63
+2026-11-07 17:00:00;Harobanda;NigerNet;4.25;96
+2026-11-03 12:00:00;Talladjé;Kaoura Mobile;2.61;80
+2026-11-08 10:00:00;Yantala;Kaoura Mobile;5.26;
+2026-11-06 10:00:00;Plateau;Kaoura Mobile;6.7;158
+2026-11-06 06:00:00;Talladjé;NigerNet;5.04;38
+2026-11-08 19:00:00;Talladjé;SahelTel;3.09;100
+2026-11-03 22:00:00;Talladjé;NigerNet;3.39;128
+2026-11-03 20:00:00;Yantala;SahelTel;5.25;
+2026-11-04 07:00:00;Lazaret;Kaoura Mobile;;132
+2026-11-07 21:00:00;Lazaret;SahelTel;3.97;130
+2026-11-02 15:00:00;Yantala;SahelTel;11.21;34
+2026-11-06 10:00:00;Talladjé;NigerNet;7.46;141
+2026-11-07 07:00:00;Harobanda;NigerNet;3.19;73
+2026-11-07 13:00:00;Plateau;SahelTel;10.4;31
+2026-11-07 10:00:00;Harobanda;SahelTel;5.59;99
+2026-11-05 07:00:00;Yantala;SahelTel;9.58;30
+2026-11-07 21:00:00;Plateau;NigerNet;6.63;128
+2026-11-07 20:00:00;Lazaret;Kaoura Mobile;1.14;141
+2026-11-04 23:00:00;Lazaret;SahelTel;9.39;32
+2026-11-04 11:00:00;Harobanda;SahelTel;8.05;93
+2026-11-07 23:00:00;Plateau;Kaoura Mobile;2.86;60
+2026-11-08 08:00:00;Plateau;NigerNet;6.7;82
+2026-11-05 21:00:00;Talladjé;Kaoura Mobile;2.2;97
+2026-11-04 15:00:00;Harobanda;NigerNet;4.16;35
+2026-11-04 15:00:00;Harobanda;NigerNet;4.32;
+2026-11-03 06:00:00;Lazaret;Kaoura Mobile;3.24;90
+2026-11-08 19:00:00;Plateau;SahelTel;5.82;88
+2026-11-08 13:00:00;Harobanda;SahelTel;5.23;101
+2026-11-06 11:00:00;Plateau;NigerNet;10.9;
+2026-11-03 08:00:00;Plateau;NigerNet;8.5;45
+2026-11-07 07:00:00;Talladjé;Kaoura Mobile;2.76;71
+2026-11-02 11:00:00;Yantala;Kaoura Mobile;3.5;86
+2026-11-03 23:00:00;Harobanda;NigerNet;4.08;79
+2026-11-06 18:00:00;Lazaret;Kaoura Mobile;4.51;106
+2026-11-03 13:00:00;Yantala;NigerNet;8.23;154
+2026-11-04 06:00:00;Harobanda;Kaoura Mobile;3.84;140
+2026-11-05 11:00:00;Talladjé;Kaoura Mobile;1.16;60
+2026-11-04 07:00:00;Harobanda;Kaoura Mobile;4.81;101
+2026-11-06 07:00:00;Yantala;NigerNet;5.6;100
+2026-11-08 09:00:00;Harobanda;SahelTel;8.14;84
+2026-11-05 22:00:00;Plateau;Kaoura Mobile;3.82;50
+2026-11-06 08:00:00;Yantala;Kaoura Mobile;2.7;42
+2026-11-04 23:00:00;Plateau;Kaoura Mobile;3.53;108
+2026-11-06 14:00:00;Harobanda;NigerNet;2.21;72
+2026-11-05 14:00:00;Plateau;Kaoura Mobile;4.28;26
+2026-11-05 16:00:00;Plateau;SahelTel;11.16;37
+2026-11-03 14:00:00;Talladjé;NigerNet;5.2;98
+2026-11-04 08:00:00;Plateau;Kaoura Mobile;4.62;140
+2026-11-03 22:00:00;Harobanda;NigerNet;3.48;76
+2026-11-07 07:00:00;Lazaret;Kaoura Mobile;3.33;117
+2026-11-02 15:00:00;Talladjé;NigerNet;6.55;64
+2026-11-07 10:00:00;Yantala;SahelTel;7.8;65
+2026-11-05 15:00:00;Talladjé;NigerNet;5.08;60
+2026-11-04 23:00:00;Plateau;NigerNet;7.15;67
+2026-11-08 23:00:00;Yantala;NigerNet;;142
+2026-11-05 13:00:00;Lazaret;SahelTel;8.58;38
+2026-11-05 21:00:00;Harobanda;Kaoura Mobile;0.89;100
+2026-11-02 11:00:00;Plateau;Kaoura Mobile;3.96;90
+2026-11-05 22:00:00;Yantala;SahelTel;6.58;82
+2026-11-08 06:00:00;Harobanda;Kaoura Mobile;4.12;92
+2026-11-05 10:00:00;Lazaret;NigerNet;6.75;77
+2026-11-04 09:00:00;Yantala;NigerNet;6.44;
+2026-11-04 15:00:00;Lazaret;Kaoura Mobile;4.58;107
+2026-11-04 16:00:00;Yantala;NigerNet;6.82;117
+2026-11-07 09:00:00;Harobanda;SahelTel;7.34;46
+2026-11-05 18:00:00;Plateau;NigerNet;6.08;47
+2026-11-05 18:00:00;Yantala;NigerNet;6.17;64
+2026-11-04 06:00:00;Harobanda;Kaoura Mobile;2.81;65
+2026-11-04 17:00:00;Plateau;SahelTel;13.4;55
+2026-11-05 17:00:00;Lazaret;NigerNet;9.17;
+2026-11-07 11:00:00;Lazaret;SahelTel;8.36;42
